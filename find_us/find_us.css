@@ -1,0 +1,618 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 1em;
+}
+.section_symphony{
+    width: 99vw;
+    height: 80vh;
+    background-image: url(images/Hero\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+header{
+    width: 99vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2%;
+    gap: 26vw;
+}
+nav ul{
+    margin-left: 2%;
+    text-decoration: none;
+    font-family: "Lora", serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2vw;
+    list-style-type: none;
+    background-color: black;
+    opacity: 0.5;
+    color: white;
+    text-align: center;
+    font-size: 0.8em;
+    width: 24vw;
+    height: 6vh;
+    line-height: 48px;
+    border: none;
+    border-radius: 100vw;
+}
+nav ul a{
+  text-decoration: none;
+  color: inherit;
+}
+.nav_button{
+    background-color: #f4b53f;
+    font-size: 1em;
+    font-family: "Lora", serif;
+    display: inline-block;
+    width: 10vw;
+    height: 6vh;
+    line-height: 48px;
+    border: none;
+    border-radius: 100vw;
+    text-decoration: none;
+    box-shadow: 0 0 5px #F9C06A;
+}
+.section_content{
+    width: 99vw;
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.welcome{
+    width: 20vw;
+    height: 12vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.welcome img{
+    display: flex;
+    justify-content: center;
+    width: 19vw;
+    height: 10vh;
+}
+.welcome_text{
+    font-size: 2.5em;
+    letter-spacing: 0.1em;
+    font-family: "Cormorant Garamond", serif;
+    font-style: italic;
+    color: #F9E68E;
+    text-align: center;
+    width: 25vw;
+    height: 5vh;
+}
+.symphony_text{
+    color: #FDFDFD;
+    font-family: "Cormorant Garamond", serif;
+    text-align: center;
+    width: 40vw;
+    height: 10vh;
+    font-size: 4em;
+}
+.savor_text{
+    color: #EDEDED;
+    text-align: center;
+    font-size: 1.1em;
+    font-family: "Lora", serif;
+    opacity: 0.8;
+    width: 40vw;
+    height: 10vh;
+}
+.section_contact{
+  width: 99vw;
+  height: 160vh;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4vh;
+}
+.contact_top{
+  width: 86vw;
+  height: 68vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 4vw;
+}
+.contact_form_box{
+  width: 34vw;
+  height: 67vh;
+  background-color: #FFFFFF;
+  border-radius: 1.4vw;
+  padding: 3vh 2vw;
+  -webkit-box-shadow: 0px 0px 16px 0px rgba(0, 0, 0, 0.2);
+  -moz-box-shadow: 0px 0px 16px 0px rgba(0, 0, 0, 0.2);
+  box-shadow: 0px 0px 16px 0px rgba(0, 0, 0, 0.2);
+}
+.contact_form_title{
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.6em;
+  color: #1E1E1E;
+  height: 5vh;
+  display: flex;
+  align-items: center;
+}
+.contact_inputs{
+  width: 30vw;
+  height: 40vh;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2vh;
+  margin-top: 1.5vh;
+}
+.contact_input{
+  width: 30vw;
+  height: 4.8vh;
+  border-radius: 0.8vw;
+  border: 0.15vh solid rgba(0,0,0,0.12);
+  padding-left: 1vw;
+  font-family: "Lora", serif;
+  font-size: 0.85em;
+  outline: none;
+}
+.contact_phone{
+  width: 30vw;
+  height: 4.8vh;
+  border-radius: 0.8vw;
+  border: 0.15vh solid rgba(0,0,0,0.12);
+  display: flex;
+  align-items: center;
+  gap: 0.6vw;
+  padding-left: 0.8vw;
+}
+.phone_flag_place{
+  object-fit: cover;
+  display: flex;
+  border-radius: 0.8vw;
+  border: 0.15vh solid rgba(0,0,0,0.12);
+  justify-content: center;
+}
+.phone_code{
+  font-family: "Lora", serif;
+  font-size: 0.85em;
+  color: #1E1E1E;
+  width: 2vw;
+}
+.contact_input_phone{
+  width: 24vw;
+  height: 4.2vh;
+  border: none;
+  outline: none;
+  font-family: "Lora", serif;
+  font-size: 0.85em;
+}
+.contact_textarea{
+  width: 30vw;
+  height: 24vh;
+  border-radius: 0.8vw;
+  border: 0.15vh solid rgba(0,0,0,0.12);
+  padding-left: 1vw;
+  padding-top: 1vh;
+  font-family: "Lora", serif;
+  font-size: 0.85em;
+  outline: none;
+  resize: none;
+}
+.contact_check{
+  width: 30vw;
+  height: 6vh;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8vw;
+  margin-top: 1.5vh;
+}
+.contact_checkbox{
+  width: 1.1vw;
+  height: 1.1vw;
+  margin-top: 0.4vh;
+}
+.contact_check_text{
+  font-family: "Lora", serif;
+  font-size: 1em;
+  color: #6F6F6F;
+  width: 27vw;
+  line-height: 1.4;
+}
+.contact_link{
+  text-decoration: underline;
+  color: #6F6F6F;
+}
+.contact_button{
+  background-color: #F4C73F;
+  font-size: 0.9em;
+  font-family: "Lora", serif;
+  display: inline-block;
+  width: 30vw;
+  height: 5.5vh;
+  line-height: 5.5vh;
+  border: none;
+  border-radius: 100vw;
+  text-decoration: none;
+  color: #1E1E1E;
+  text-align: center;
+  margin-top: 2vh;
+  box-shadow: 0 0 1vh rgba(244,199,63,0.5);
+}
+.contact_info_box{
+  width: 44vw;
+  height: 46vh;
+  padding-top: 1vh;
+}
+
+.contact_title{
+  font-family: "Cormorant Garamond", serif;
+  font-size: 3.4em;
+  color: #1E1E1E;
+  width: 34vw;
+  height: 12vh;
+  line-height: 1.05;
+}
+.contact_subtitle{
+  font-family: "Lora", serif;
+  font-size: 1.4em;
+  color: #6F6F6F;
+  width: 34vw;
+  height: 5vh;
+  margin-top: 1vh;
+}
+.contact_info_grid{
+  width: 44vw;
+  height: 26vh;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2vh 3vw;
+  margin-top: 3vh;
+}
+.info_item{
+  width: 20vw;
+  height: 11vh;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9vw;
+}
+.info_icon_place{
+  width: 1.6vw;
+  height: 1.6vw;
+}
+.info_text{
+  width: 16vw;
+  height: 11vh;
+}
+.info_title{
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.3em;
+  color: #1E1E1E;
+  height: 3.5vh;
+}
+.info_desc_row{
+  width: 12vw;
+  height: 6vh;
+  display: flex;
+  align-items: flex-start;
+}
+.info_desc{
+  font-family: "Lora", serif;
+  font-size: 0.75em;
+  color: #6F6F6F;
+  line-height: 1.35;
+}
+.info_item{
+  width: 20vw;
+  height: 11vh;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9vw;
+}
+.info_icon_place_hours{
+  width: 1.6vw;
+  height: 1.6vw;
+}
+.info_hours_block{
+  width: 25vw;
+  height: 15vh;
+}
+.info_text_hours{
+  width: 16vw;
+  height: 11vh;
+}
+.info_title_hours{
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.3em;
+  color: #1E1E1E;
+  height: 3.5vh;
+}
+.info_desc_r_hours{
+  width: 20vw;
+  height: 6vh;
+  display: flex;
+  align-items: flex-start;
+}
+.info_desc_hours{
+  font-family: "Lora", serif;
+  font-size: 0.75em;
+  color: #6F6F6F;
+  line-height: 1.35;
+}
+.contact_map{
+  width: 86vw;
+  height: 65vh;
+  border-radius: 1.4vw;
+  background-color: #EDEDED;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 0.15vh solid rgba(0,0,0,0.08);
+}
+.map_placeholder_text{
+  font-family: "Lora", serif;
+  font-size: 1em;
+  color: rgba(0,0,0,0.45);
+}
+.map_iframe{
+  width: 86vw;
+  height: 65vh;
+  border: none;
+  border-radius: 1.4vw;
+}
+.section_locations{
+  width: 99vw;
+  height: 55vh;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.locations_wrap{
+  width: 80vw;
+  height: 35vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.locations_left{
+  width: 30vw;
+  height: 35vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 2vh;
+  padding-top: 3vh;
+}
+.locations_title{
+  font-family: "Cormorant Garamond", serif;
+  font-size: 4em;
+  color: #1E1E1E;
+  line-height: 1.05;
+}
+.locations_subtitle{
+  font-family: "Lora", serif;
+  font-size: 1.2em;
+  color: #6F6F6F;
+  line-height: 1.45;
+  width: 22vw;
+}
+.locations_right{
+  width: 40vw;
+  height: 35vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: 4vh;
+}
+.locations_col{
+  width: 26vw;
+  height: 35vh;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5vh;
+}
+.loc_item{
+  width: 20vw;
+  height: 8vh;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8vw;
+}
+.loc_icon_place{
+  width: 1.2vw;
+  height: 1.2vw;
+}
+.loc_text{
+  width: 22vw;
+  height: 8vh;
+}
+.loc_region{
+  font-family: "Cormorant Garamond", serif;
+  width: 16vw;
+  height: 2vh;
+  font-size: 1.1em;
+  color: #1E1E1E;
+}
+.loc_addr{
+  font-family: "Lora", serif;
+  font-size: 0.85em;
+  color: #6F6F6F;
+  line-height: 1.4;
+  margin-top: 0.7vh;
+}
+.section_footer2{
+  width: 99vw;
+  height: 110vh;
+  background-color: #031521;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 10vh;
+}
+.footer2_top{
+  width: 86vw;
+  height: 28vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.footer2_left{
+  width: 34vw;
+  height: 28vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 3vh;
+}
+.footer2_title{
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.7em;
+  height: 11vh;
+  color: #FFFFFF;
+  line-height: 1.1;
+}
+.footer2_button{
+  background-color: #F4C73F;
+  font-size: 1.2em;
+  font-family: "Lora", serif;
+  display: inline-block;
+  width: 10.5vw;
+  height: 5.8vh;
+  line-height: 5.8vh;
+  border: none;
+  border-radius: 100vw;
+  text-decoration: none;
+  color: #1E1E1E;
+  text-align: left;
+  padding-left: 2vw;
+  box-shadow: 0 0 1vh rgba(244,199,63,0.6);
+  position: relative;
+}
+.footer2_btn_icon{
+  width: 2vw;
+  height: 2vw;
+  border-radius: 100vw;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  right: 1vw;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1em;
+}
+.footer2_mid{
+  width: 16vw;
+  height: 28vh;
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  padding-top: 1vh;
+}
+.footer2_col_title{
+  font-family: "Lora", serif;
+  font-size: 1.5em;
+  color: rgba(255,255,255,0.9);
+}
+.footer2_nav{
+  list-style-type: none;
+  display: flex;
+  font-size: 1em;
+  flex-direction: column;
+  gap: 1.8vh;
+}
+.footer2_link{
+  font-family: "Lora", serif;
+  font-size: 0.85em;
+  color: rgba(255,255,255,0.65);
+  text-decoration: none;
+}
+.footer2_right{
+  width: 18vw;
+  height: 28vh;
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  padding-top: 1vh;
+}
+.footer2_social{
+  width: 14vw;
+  height: 6vh;
+  display: flex;
+  align-items: center;
+  gap: 0.9vw;
+}
+.footer2_soc_icon{
+  width: 1.8vw;
+  height: 1.8vw;
+  border-radius: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer2_info{
+  width: 86vw;
+  height: 10vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6vh;
+}
+.footer2_copy{
+  font-family: "Lora", serif;
+  font-size: 0.8em;
+  color: rgba(255,255,255,0.55);
+}
+.footer2_policy{
+  width: 22vw;
+  height: 6vh;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.8vw;
+}
+.footer2_link_small{
+  font-family: "Lora", serif;
+  font-size: 0.8em;
+  color: rgba(255,255,255,0.55);
+  text-decoration: none;
+}
+.footer2_dot{
+  font-family: "Lora", serif;
+  font-size: 1em;
+  color: rgba(255,255,255,0.35);
+}
+.footer2_line{
+  width: 86vw;
+  height: 0.2vh;
+  background-color: rgba(255,255,255,0.10);
+}
+.footer2_big_place{
+  width: 86vw;
+  height: 65vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer2_big_img{
+  width: 86vw;
+  height: 50vh;
+  object-fit: contain;
+}

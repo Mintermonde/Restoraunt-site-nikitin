@@ -1,0 +1,462 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 1em;
+}
+.section_symphony{
+    width: 99vw;
+    height: 80vh;
+    background-image: url(images/Hero.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+header{
+    width: 99vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2%;
+    gap: 26vw;
+}
+nav ul{
+    margin-left: 2%;
+    text-decoration: none;
+    font-family: "Lora", serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2vw;
+    list-style-type: none;
+    background-color: black;
+    opacity: 0.5;
+    color: white;
+    text-align: center;
+    font-size: 0.8em;
+    width: 24vw;
+    height: 6vh;
+    line-height: 48px;
+    border: none;
+    border-radius: 100vw;
+}
+nav ul a{
+  text-decoration: none;
+  color: inherit;
+}
+.nav_button{
+    background-color: #f4b53f;
+    font-size: 1em;
+    font-family: "Lora", serif;
+    display: inline-block;
+    width: 10vw;
+    height: 6vh;
+    line-height: 48px;
+    border: none;
+    border-radius: 100vw;
+    text-decoration: none;
+    box-shadow: 0 0 5px #F9C06A;
+}
+.section_content{
+    width: 99vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.welcome{
+    width: 20vw;
+    height: 4vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #FDFDFD;
+    font-size: 1em;
+    font-family: "Lora", serif;
+}
+.welcome_text{
+    font-size: 2.5em;
+    letter-spacing: 0.1em;
+    font-family: "Cormorant Garamond", serif;
+    font-style: italic;
+    color: #F9E68E;
+    text-align: center;
+    width: 25vw;
+    height: 5vh;
+}
+.symphony_text{
+    color: #FDFDFD;
+    font-family: "Cormorant Garamond", serif;
+    text-align: center;
+    width: 40vw;
+    height: 15vh;
+    font-size: 3.5em;
+}
+.savor_text{
+    color: #EDEDED;
+    text-align: center;
+    font-size: 1.35em;
+    font-family: "Lora", serif;
+    opacity: 0.8;
+    width: 40vw;
+    height: 10vh;
+}
+.section_story{
+  width: 99vw;
+  height: 375vh;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding-top: 10vh;
+  padding-bottom: 10vh;
+}
+.story_wrap{
+  width: 52vw;
+  display: flex;
+  flex-direction: column;
+  gap: 10vh;
+}
+.story_block{
+  width: 52vw;
+  display: flex;
+  flex-direction: column;
+}
+.story_title{
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.7em;
+  color: #1E1E1E;
+  font-weight: 600;
+  text-align: left;
+  margin-bottom: 2.2vh;
+}
+.story_p{
+  font-family: "Lora", serif;
+  font-size: 1.4em;
+  color: #6F6F6F;
+  line-height: 1.75;
+  width: 52vw;
+  margin-bottom: 2.2vh;
+}
+.story_quote_box{
+  width: 52vw;
+  border-left: 0.2vw solid rgb(233, 24, 24);
+  padding-left: 1.4vw;
+  margin-top: 0.5vh;
+  margin-bottom: 6vh;
+}
+.story_quote{
+  font-family: "Lora", serif;
+  font-size: 1.4em;
+  color: #5A5A5A;
+  line-height: 1.75;
+}
+.story_imgbox{
+  width: 52vw;
+  height: 65vh;
+  border-radius: 1.6vw;
+  overflow: hidden;
+  margin-top: 0.5vh;
+}
+.story_img{
+  width: 52vw;
+  height: 65vh;
+  object-fit: cover;
+  border-radius: 1.6vw;
+}
+.story_end{
+  width: 52vw;
+  display: flex;
+  flex-direction: column;
+  gap: 1.6vh;
+}
+.story_end_title{
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.7em;
+  color: #1E1E1E;
+  font-weight: 600;
+}
+.story_end_p{
+  font-family: "Lora", serif;
+  font-size: 1.4em;
+  color: #6F6F6F;
+  line-height: 1.75;
+  width: 52vw;
+}
+.section_latest_blog{
+  width: 99vw;
+  height: 105vh;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4vh;
+}
+.latest_header{
+  width: 85vw;
+  height: 20vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.latest_left{
+  width: 60vw;
+  height: 12vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 1.5vh;
+}
+.latest_title{
+  font-family: "Cormorant Garamond", serif;
+  font-size: 4em;
+  height: 10vh;
+  color: #1E1E1E;
+}
+.latest_subtitle{
+  font-family: "Lora", serif;
+  font-size: 1.6em;
+  color: #6F6F6F;
+  width: 42vw;
+  height: 10vh;
+  line-height: 1.45;
+}
+.latest_viewall{
+  background-color: #F4C73F;
+  font-family: "Lora", serif;
+  font-size: 0.85em;
+  color: #1E1E1E;
+  text-decoration: none;
+  width: 5.5vw;
+  height: 4.8vh;
+  line-height: 4.8vh;
+  border-radius: 100vw;
+  text-align: center;
+  box-shadow: 0 0 1vh rgba(244,199,63,0.6);
+  margin-top: 8.4vh;
+}
+.latest_cards{
+  width: 86vw;
+  height: 38vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1vw;
+}
+.latest_card{
+  width: 27.3vw;
+  height: 51vh;
+  border-radius: 1.4vw;
+  border: 0.15vh solid rgba(0,0,0,0.10);
+  background-color: #ffffff;
+  padding: 2vh 0.8vw;
+}
+.latest_imgbox{
+  width: 25.7vw;
+  height: 30vh;
+  border-radius: 1.2vw;
+  overflow: hidden;
+}
+.latest_img{
+  width: 25.7vw;
+  height: 30vh;
+  object-fit: cover;
+}
+.latest_text{
+  width: 25.7vw;
+  height: 16vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 1vh;
+  padding-top: 1.6vh;
+}
+.latest_date{
+  font-family: "Lora", serif;
+  font-size: 1em;
+  color: #1E1E1E;
+}
+.latest_name{
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.7em;
+  color: #1E1E1E;
+  line-height: 1.15;
+}
+.latest_desc{
+  font-family: "Lora", serif;
+  font-size: 1em;
+  color: #6F6F6F;
+  line-height: 1.4;
+}
+.section_footer2{
+  width: 99vw;
+  height: 110vh;
+  background-color: #031521;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 10vh;
+}
+.footer2_top{
+  width: 86vw;
+  height: 28vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.footer2_left{
+  width: 34vw;
+  height: 28vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 3vh;
+}
+.footer2_title{
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.7em;
+  height: 11vh;
+  color: #FFFFFF;
+  line-height: 1.1;
+}
+.footer2_button{
+  background-color: #F4C73F;
+  font-size: 1.2em;
+  font-family: "Lora", serif;
+  display: inline-block;
+  width: 10.5vw;
+  height: 5.8vh;
+  line-height: 5.8vh;
+  border: none;
+  border-radius: 100vw;
+  text-decoration: none;
+  color: #1E1E1E;
+  text-align: left;
+  padding-left: 2vw;
+  box-shadow: 0 0 1vh rgba(244,199,63,0.6);
+  position: relative;
+}
+.footer2_btn_icon{
+  width: 2vw;
+  height: 2vw;
+  border-radius: 100vw;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  right: 1vw;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1em;
+}
+.footer2_mid{
+  width: 16vw;
+  height: 28vh;
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  padding-top: 1vh;
+}
+.footer2_col_title{
+  font-family: "Lora", serif;
+  font-size: 1.5em;
+  color: rgba(255,255,255,0.9);
+}
+.footer2_nav{
+  list-style-type: none;
+  display: flex;
+  font-size: 1em;
+  flex-direction: column;
+  gap: 1.8vh;
+}
+.footer2_link{
+  font-family: "Lora", serif;
+  font-size: 0.85em;
+  color: rgba(255,255,255,0.65);
+  text-decoration: none;
+}
+.footer2_right{
+  width: 18vw;
+  height: 28vh;
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  padding-top: 1vh;
+}
+.footer2_social{
+  width: 14vw;
+  height: 6vh;
+  display: flex;
+  align-items: center;
+  gap: 0.9vw;
+}
+.footer2_soc_icon{
+  width: 1.8vw;
+  height: 1.8vw;
+  border-radius: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer2_info{
+  width: 86vw;
+  height: 10vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6vh;
+}
+.footer2_copy{
+  font-family: "Lora", serif;
+  font-size: 0.8em;
+  color: rgba(255,255,255,0.55);
+}
+.footer2_policy{
+  width: 22vw;
+  height: 6vh;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.8vw;
+}
+.footer2_link_small{
+  font-family: "Lora", serif;
+  font-size: 0.8em;
+  color: rgba(255,255,255,0.55);
+  text-decoration: none;
+}
+.footer2_dot{
+  font-family: "Lora", serif;
+  font-size: 1em;
+  color: rgba(255,255,255,0.35);
+}
+.footer2_line{
+  width: 86vw;
+  height: 0.2vh;
+  background-color: rgba(255,255,255,0.10);
+}
+.footer2_big_place{
+  width: 86vw;
+  height: 65vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer2_big_img{
+  width: 86vw;
+  height: 50vh;
+  object-fit: contain;
+}
